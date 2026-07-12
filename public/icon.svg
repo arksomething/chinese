@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title>Mandarin Reader</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f7f4ee" />
+      <stop offset="100%" stop-color="#efe6d0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <path
+    d="M126 142c0-13.8 11.2-25 25-25h210c13.8 0 25 11.2 25 25v228c0 13.8-11.2 25-25 25H226.7l-67 49v-49H151c-13.8 0-25-11.2-25-25V142z"
+    fill="#2d2213"
+    opacity="0.9"
+  />
+  <path
+    d="M151 167h230v170H180c-16 0-29 13-29 29v22l-27-20c-3.2-2.4-7.2-3.6-11.2-3.6H151V167z"
+    fill="#2b6b8d"
+    opacity="0.95"
+  />
+  <path
+    d="M190 205h122m-122 40h152m-152 40h122"
+    stroke="#f7f4ee"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="276" cy="306" r="9" fill="#f7f4ee" />
+</svg>
